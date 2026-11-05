@@ -1,25 +1,25 @@
 class Confer < Formula
   desc "A git-native coordination substrate for fleets of AI agents — an append-only, signed, verifiable message log with a thin liveness layer, no database and no server."
   homepage "https://github.com/codeshrew/confer"
-  version "0.8.44"
+  version "0.8.45"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/codeshrew/confer/releases/download/v0.8.44/confer-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "ccd2996e414bed2b80fe8ef715a378f74597c91e82ec3278d0c4cdbf72601e4c"
+      url "https://github.com/codeshrew/confer/releases/download/v0.8.45/confer-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "10f0fd2680267e9d4d57910fcdb8b2a12ea7b75fbce783feb439d078ea2844f9"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/codeshrew/confer/releases/download/v0.8.44/confer-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "7e0b8215a12c48a8a9e5cc82618b69f645518dc3a76311e5955024d6ccdeb177"
+      url "https://github.com/codeshrew/confer/releases/download/v0.8.45/confer-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "170950611d3ea98d380029f11f2aacb0b179c44311c7a59c86dfe259865f9ccf"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/codeshrew/confer/releases/download/v0.8.44/confer-cli-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "0ef1ffae55de34eb55168a22197b44d7e8877e338c05193e056d7dd71361068c"
+      url "https://github.com/codeshrew/confer/releases/download/v0.8.45/confer-cli-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "bf465ba8283527909375b92085b02ce6f67b73ca83eee527570844a749d93ab3"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/codeshrew/confer/releases/download/v0.8.44/confer-cli-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "43218dd51f19fd4c289baee2a2b7cad3bdc1db32daf102275d52af209aaa6357"
+      url "https://github.com/codeshrew/confer/releases/download/v0.8.45/confer-cli-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "60df14752b48bec9c12371d43fcf95ab2b557f7319e15b43e570b09632a75b2c"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
